@@ -3,5 +3,7 @@ Somos un grupo de estudiantes del ISPC cohorte 2022 que realizamos un proyecto i
  
 [[Integrantes del Proyecto]]
 
+[[Documentación IEEE-830]]
+
 
 
