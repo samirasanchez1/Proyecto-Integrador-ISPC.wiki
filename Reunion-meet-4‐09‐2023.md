@@ -1,4 +1,4 @@
-# Reunión de Meet con los siguientes integrantes
+# Reunión con los siguientes integrantes
 Desirée Mingorance, Ediberto Coronel, Lucia Soler, María José Carrazan y Samira Sánchez Escudero.
 Nos reunimos para trabajar sobre las consignas del Sprint 0. Determinar tareas a realizar y asignarlas.
 
