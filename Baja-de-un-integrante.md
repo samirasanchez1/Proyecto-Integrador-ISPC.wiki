@@ -1,0 +1,1 @@
+Queremos confirmar la baja del Integrante ****Jonathan Montenegro****, ya que por razones laborales no puede continuar colaborando con el proyecto. Agradecemos todo su trabajo y compañerismo en todo lo recorrido.
