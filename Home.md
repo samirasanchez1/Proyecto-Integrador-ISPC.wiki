@@ -7,5 +7,7 @@ Somos un grupo de estudiantes del ISPC cohorte 2022 que realizamos un proyecto i
 
 [[Sprint 1]]
 
+[[Sprint 2]]
+
 
 
